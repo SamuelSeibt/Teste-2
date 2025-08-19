@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Relatório - {{ nome }}</title>
+</head>
+<body>
+    <h1>Relatório do Plano: {{ nome }}</h1>
+    <ul>
+        {% for valor in valores %}
+            <li>Amostra: {{valor}}</li>
+        {% endfor %}
+    </ul>
+    <h3>Média: {{media}}</h3>
+    <a href="/">Voltar</a>
+</body>
+</html>
